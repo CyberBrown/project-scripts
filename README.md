@@ -1,4 +1,23 @@
-# project-scripts
+# ⚠️ ARCHIVED - Replaced by Chezmoi Dotfiles
+
+> **This repo has been superseded by [chezmoi](https://www.chezmoi.io/) for dotfile management.**
+>
+> **New repo:** [CyberBrown/dotfiles](https://github.com/CyberBrown/dotfiles)
+
+## Migration
+
+The `get-started` and `wrap-up` scripts are now managed via chezmoi:
+
+```bash
+sh -c "$(curl -fsLS get.chezmoi.io)" -- init --apply git@github.com:CyberBrown/dotfiles.git -b ~/.local/bin
+source ~/.bashrc
+```
+
+Scripts are installed to `~/.local/bin/` and work exactly the same way.
+
+---
+
+# project-scripts (Legacy)
 
 CLI tools for managing development project workflows - clone, develop, backup, and cleanup.
 
